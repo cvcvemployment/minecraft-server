@@ -1,0 +1,23 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:grass_block": 1,
+      "minecraft:redstone_torch": 15,
+      "minecraft:dirt_path": 14
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 176,
+      "minecraft:time_since_rest": 25758,
+      "minecraft:walk_one_cm": 4592,
+      "minecraft:total_world_time": 25758,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 179111,
+      "minecraft:crouch_one_cm": 184,
+      "minecraft:sneak_time": 314,
+      "minecraft:play_time": 25758,
+      "minecraft:jump": 11,
+      "minecraft:time_since_death": 25758
+    }
+  },
+  "DataVersion": 4790
+}
